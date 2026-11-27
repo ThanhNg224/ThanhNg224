@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="250" height="96" viewBox="0 0 250 96" role="img" aria-labelledby="title description">
-  <title id="title">Android device monitor</title>
-  <desc id="description">Web app and API for live Android terminal monitoring.</desc>
+  <title id="title">Android Device Monitor</title>
+  <desc id="description">Live monitoring and OTA updates for Android terminals.</desc>
   <style>
     .panel { fill: #f4faf7; stroke: #bed7cd; }
     .icon-tile { fill: #d8eee5; }
@@ -18,7 +18,7 @@
   <rect class="panel" x=".5" y=".5" width="249" height="95" rx="12"/>
   <rect class="icon-tile" x="14" y="13" width="30" height="30" rx="8"/>
   <g class="icon" transform="translate(20 19)"><rect x="1.5" y="2.5" width="15" height="11" rx="2"/><path d="M6 16h6M9 13.5V16M4 8h2l1.5-2L10 10l1.5-2H14"/></g>
-  <text class="name" x="53" y="33">Android device monitor</text>
-  <text class="copy" x="15" y="62">Web app and API for live</text>
-  <text class="copy" x="15" y="79">Android terminal monitoring.</text>
+  <text class="name" x="53" y="33">Android Device Monitor</text>
+  <text class="copy" x="15" y="62">Live monitoring and OTA</text>
+  <text class="copy" x="15" y="79">updates for Android terminals.</text>
 </svg>

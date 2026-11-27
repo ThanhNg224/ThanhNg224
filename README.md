@@ -4,20 +4,20 @@ I’m a developer from Vietnam. I build mobile apps with Kotlin, Flutter, and Re
 
 **[↗ Portfolio](https://thanhng224.github.io/react-portfolio/)** · [💼 LinkedIn](https://www.linkedin.com/in/nguy%E1%BB%85n-ph%C3%BAc-th%C3%A0nh-a7a8b3355/) · [✉️ Email](mailto:thanhng224@gmail.com)
 
-## A few projects
+## Featured projects
 
-[![DSoft. Flutter app for spa bookings, customers, and inventory.](./assets/project-dsoft.svg)](https://github.com/ThanhNg224/DSoft)
+[![Mobile Starter Kits. Seven mobile app and SDK starters. Android, React Native, and Flutter.](./assets/project-mobile-starter-kits.svg)](https://github.com/ThanhNg224/mobile-starter-kits)
 [![DeskBridge. Share a Mac’s mouse and keyboard with Android.](./assets/project-deskbridge.svg)](https://github.com/ThanhNg224/DeskBridge)
-[![Android device monitor. Web app and API for live Android terminal monitoring.](./assets/project-device-monitor.svg)](https://github.com/ThanhNg224/device_management_full)
-[![Jetpack Compose starter. Kotlin starter with navigation and offline caching.](./assets/project-compose-starter.svg)](https://github.com/ThanhNg224/kotlin-android-mvvm-template2)
-[![Raincaster. Rain forecasts from a trained model, served by a Flask API.](./assets/project-raincaster.svg)](https://github.com/ThanhNg224/Raincaster)
-[![ChronoLoop. 2D platformer where replays help solve puzzles.](./assets/project-chrono-loop.svg)](https://github.com/ThanhNg224/ChronoLoop)
+[![MotoNav HUD. Google Maps directions on a Xiaomi watch over Bluetooth LE.](./assets/project-motonav-hud.svg)](https://github.com/ThanhNg224/moto-nav-hud)
+[![Viettel Identity Kiosk. Android kiosk for national ID and passport verification.](./assets/project-viettel-identity-kiosk.svg)](https://github.com/ThanhNg224/Viettel_Demo)
+[![Android Device Monitor. Live monitoring and OTA updates for Android terminals.](./assets/project-device-monitor.svg)](https://github.com/ThanhNg224/device_management_full)
+[![Android File Recovery. Scan, preview, and selectively restore media on Android.](./assets/project-android-file-recovery.svg)](https://github.com/ThanhNg224/mb01_file_recovery)
 
 <details>
 <summary>Tools I work with</summary>
 
 - **Mobile** · Kotlin, Java, Jetpack Compose, Flutter, React Native
-- **App starters** · [Android / Compose](https://github.com/ThanhNg224/kotlin-android-mvvm-template2) · [Flutter](https://github.com/ThanhNg224/FlutterCoreBase) · [React Native / Expo](https://github.com/ThanhNg224/ReactNativeCoreBase)
+- **App and SDK starters** · [Mobile Starter Kits](https://github.com/ThanhNg224/mobile-starter-kits)
 - **Web** · React, Next.js, Tailwind CSS
 - **Backend and data** · Node.js, Flask, Firebase, Firestore, SQL Server, MySQL, MongoDB
 - **Desktop** · Swift, macOS
