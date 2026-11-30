@@ -7,7 +7,7 @@ I’m a developer from Vietnam. I build mobile apps with Kotlin, Flutter, and Re
 ## Featured projects
 
 [![Mobile Starter Kits. Seven mobile app and SDK starters. Android, React Native, and Flutter.](./assets/project-mobile-starter-kits.svg)](https://github.com/ThanhNg224/mobile-starter-kits)
-[![DeskBridge. Share a Mac’s mouse and keyboard with Android.](./assets/project-deskbridge.svg)](https://github.com/ThanhNg224/DeskBridge)
+[![DeskAcross. Share a Mac’s mouse and keyboard with Android.](./assets/project-deskacross.svg)](https://github.com/ThanhNg224/DeskAcross)
 [![MotoNav HUD. Google Maps directions on a Xiaomi watch over Bluetooth LE.](./assets/project-motonav-hud.svg)](https://github.com/ThanhNg224/moto-nav-hud)
 [![Viettel Identity Kiosk. Android kiosk for national ID and passport verification.](./assets/project-viettel-identity-kiosk.svg)](https://github.com/ThanhNg224/Viettel_Demo)
 [![Android Device Monitor. Live monitoring and OTA updates for Android terminals.](./assets/project-device-monitor.svg)](https://github.com/ThanhNg224/device_management_full)
