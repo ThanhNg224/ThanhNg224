@@ -1,6 +1,6 @@
 ![Hi, I’m Thanh. Mobile apps, web apps and APIs, desktop tools, data and ML, and 2D games.](./assets/profile-banner.svg)
 
-I’m a developer from Vietnam. I build mobile apps with Kotlin, Flutter, and React Native, along with web apps, APIs, and tools for macOS. I’ve also worked on rain prediction and a 2D puzzle platformer.
+I’m a developer from Vietnam. I build mobile apps with Kotlin, Flutter, and React Native, along with web apps, APIs, and tools for macOS. I’ve also worked on data engineering and a 2D puzzle platformer.
 
 **[↗ Portfolio](https://thanhng224.github.io/react-portfolio/)** · [💼 LinkedIn](https://www.linkedin.com/in/nguy%E1%BB%85n-ph%C3%BAc-th%C3%A0nh-a7a8b3355/) · [✉️ Email](mailto:thanhng224@gmail.com)
 
