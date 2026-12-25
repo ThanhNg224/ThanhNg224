@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="250" height="96" viewBox="0 0 250 96" role="img" aria-labelledby="title description">
   <title id="title">DeskAcross</title>
-  <desc id="description">Share a Mac’s mouse and keyboard with Android.</desc>
+  <desc id="description">Control Android with a Mac or Windows PC.</desc>
   <style>
     .panel { fill: #f4faf7; stroke: #bed7cd; }
     .icon-tile { fill: #d8eee5; }
@@ -19,6 +19,6 @@
   <rect class="icon-tile" x="14" y="13" width="30" height="30" rx="8"/>
   <g class="icon" transform="translate(20 19)"><rect x="1.5" y="3" width="15" height="10.5" rx="2"/><path d="M6 16h6M9 13.5V16m-3-8h6m-2-2 2 2-2 2"/></g>
   <text class="name" x="53" y="33">DeskAcross</text>
-  <text class="copy" x="15" y="62">Share a Mac’s mouse and</text>
-  <text class="copy" x="15" y="79">keyboard with Android.</text>
+  <text class="copy" x="15" y="62">Control Android with</text>
+  <text class="copy" x="15" y="79">a Mac or Windows PC.</text>
 </svg>
