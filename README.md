@@ -1,4 +1,4 @@
-![Pixel art of a developer coding on a laptop on a rainy night in Hanoi.](./assets/profile-banner.gif)
+![Pixel art of a developer coding on a laptop on a rainy night in Hanoi.](./assets/profile-banner-v2.gif)
 
 # Hi, I’m Thanh
 
