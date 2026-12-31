@@ -1,4 +1,6 @@
-![Hi, I’m Thanh. Mobile apps, web apps and APIs, desktop tools, data and ML, and 2D games.](./assets/profile-banner.svg)
+![Pixel art of a developer coding on a laptop on a rainy night in Hanoi.](./assets/profile-banner.gif)
+
+# Hi, I’m Thanh
 
 I’m a developer from Vietnam. I build mobile apps with Kotlin, Flutter, and React Native, along with web apps, APIs, and tools for macOS and Windows. I’ve also worked on data engineering and a 2D puzzle platformer.
 
